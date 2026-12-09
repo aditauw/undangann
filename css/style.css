@@ -136,3 +136,38 @@ main .orn,footer .orn{display:none}
 
 /* perbaikan: tombol outline tetap terbaca saat disentuh/hover */
 .btn.o:hover{background:var(--dusty);border-color:var(--dusty);color:#fff}
+
+
+/* Galeri HP lebih seimbang */
+@media (max-width: 699px) {
+    .gal2 {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: auto;
+        grid-auto-flow: row;
+        gap: 12px;
+        columns: auto;
+        align-items: start;
+    }
+
+    .gal2 .g2 {
+        width: 100%;
+        aspect-ratio: 4 / 5;
+        margin: 0;
+        display: block;
+        overflow: hidden;
+    }
+
+    .gal2 .g2 img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .gal2 .g2:nth-child(n) {
+        grid-column: span 1;
+        grid-row: span 1;
+    }
+}
