@@ -11,7 +11,6 @@ $('#map').src='https://www.google.com/maps?q='+q+'&output=embed';
 var mapUrl='https://www.google.com/maps/search/?api=1&query='+q;
 $('#mapBtn').href=mapUrl;
 $('#dirBtn').href='https://www.google.com/maps/dir/?api=1&destination='+q+'&travelmode=driving';
-try{new QRCode($('#qr'),{text:mapUrl,width:160,height:160,colorDark:'#243B64',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.L})}catch(e){$('#qr').innerHTML='<a href="'+mapUrl+'" target="_blank" rel="noopener">Buka lokasi</a>'}
 /* kalender */
 (function(){var f=function(d){return d.toISOString().replace(/[-:]|\.\d{3}/g,'')};var p='';
 if(CFG.date){var s=new Date(CFG.date);p='&dates='+f(s)+'/'+f(new Date(+s+3*36e5))}
